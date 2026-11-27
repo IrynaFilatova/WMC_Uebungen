@@ -1,0 +1,76 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+header {
+  background-color: #59333f;
+  color: #f5efeb;
+  text-align: center;
+  padding: 35px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: normal;
+  margin: 0;
+}
+
+header p {
+  color: #e5d2cb;
+  letter-spacing: 3px;
+}
+
+.team-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.employee {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  border-top: 4px solid #a05e70;
+  box-shadow: 0 4px 12px #e5d2cb;
+}
+
+.employee h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: #59333f;
+  margin-top: 0;
+  border-bottom: 1px solid #e5d2cb;
+  padding-bottom: 10px;
+}
+
+.employee p {
+  color: #795762;
+  margin: 10px 0;
+}
+
+.employee p:last-child {
+  background-color: #e5d2cb;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.employee p.Frei {
+  background-color: #dfe9da;
+  color: #486044;
+}
+
+.employee p.Pause {
+  background-color: #f1e4cc;
+  color: #967342;
+}
+
+.employee p.Beschäftigt {
+  background-color: #e5d2cb;
+  color: #59333f;
+}
